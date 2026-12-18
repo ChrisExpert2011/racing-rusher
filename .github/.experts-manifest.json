@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "files": [
+    ".github/workflows/deploy.yml",
+    "README.md",
+    "index.html",
+    "package-lock.json",
+    "package.json",
+    "src/App.tsx",
+    "src/components/AttractMode.tsx",
+    "src/components/RaceView.tsx",
+    "src/components/Screens.tsx",
+    "src/game/audio.ts",
+    "src/game/data.ts",
+    "src/game/engine.ts",
+    "src/game/persistence.ts",
+    "src/game/render.ts",
+    "src/game/types.ts",
+    "src/game/world.ts",
+    "src/index.css",
+    "src/main.tsx",
+    "tsconfig.json",
+    "vite.config.ts"
+  ]
+}
