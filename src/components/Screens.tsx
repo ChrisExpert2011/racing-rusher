@@ -1,4 +1,4 @@
-import { DIFFICULTY_LABEL, MODES, TRACKS, computeReward, formatTime, getCar, getTrack, ordinal } from "../game/data";
+import { CARS, DIFFICULTY_LABEL, MODES, TRACKS, computeReward, formatTime, getCar, getTrack, ordinal } from "../game/data";
 import type { CarSpec, Difficulty, GameMode, Progress, Settings, TrackSpec } from "../game/types";
 import type { RaceResultData, Telemetry } from "../game/engine";
 
